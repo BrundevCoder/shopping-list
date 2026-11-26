@@ -1,5 +1,7 @@
 ![Banner](README_files/image.png)
 
+![stats](https://hackatime.hackclub.com/api/v1/badge/U0ASCH2DQFM/BrundevCoder/shopping-list)
+
 # Shopping List
 
 **Shopping List** it's a website that helps you save your shopping list online!
